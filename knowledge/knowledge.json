@@ -1,0 +1,908 @@
+{
+  "$schema": "knowledge-schema.json",
+  "packageName": "package",
+  "version": "0.1.0-development",
+  "generatedAt": "2026-05-01T17:35:55.699Z",
+  "totalComponents": 58,
+  "components": {
+    "Input": {
+      "name": "Input",
+      "exportName": "Input",
+      "importStatement": "import { Input } from 'package'",
+      "category": "Global Components/Input",
+      "description": "",
+      "usageGuidelines": [],
+      "avoidGuidelines": [],
+      "lastUpdated": "",
+      "owner": "",
+      "props": {
+        "name": {
+          "type": "string",
+          "required": false
+        },
+        "label": {
+          "type": "string",
+          "required": false
+        },
+        "theme": {
+          "type": "string",
+          "required": false,
+          "default": "light"
+        },
+        "useDivLabel": {
+          "type": "bool",
+          "required": false
+        },
+        "id": {
+          "type": "string",
+          "required": false
+        },
+        "onChange": {
+          "type": "func",
+          "required": false
+        },
+        "onBlur": {
+          "type": "func",
+          "required": false
+        },
+        "value": {
+          "type": "string",
+          "required": false
+        },
+        "type": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["unknown", "unknown", "unknown"]
+        },
+        "errorMessage": {
+          "type": "string",
+          "required": false
+        },
+        "disabled": {
+          "type": "bool",
+          "required": false
+        },
+        "valid": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        },
+        "invalid": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        },
+        "maxLength": {
+          "type": "string",
+          "required": false
+        },
+        "textAlignment": {
+          "type": "string",
+          "required": false,
+          "default": "mvne-text-left"
+        },
+        "className": {
+          "type": "string",
+          "required": false,
+          "default": "mvne-w-full"
+        },
+        "labelClassName": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "placeholder": {
+          "type": "string",
+          "required": false
+        },
+        "lableTestId": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "examples": [
+        {
+          "name": "InputStory",
+          "props": {},
+          "code": "<Input/>"
+        },
+        {
+          "name": "Default",
+          "props": {
+            "label": "Last Name",
+            "theme": "dark",
+            "type": "text",
+            "placeholder": "Enter Last Name",
+            "lableTestId": "pm-input-lable"
+          },
+          "code": "<Input\n  label=\"Last Name\"\n  theme=\"dark\"\n  type=\"text\"\n  placeholder=\"Enter Last Name\"\n  lableTestId=\"pm-input-lable\"\n/>"
+        },
+        {
+          "name": "InputWithLabel",
+          "props": {
+            "label": "Last Name",
+            "type": "text",
+            "labelClassName": "",
+            "placeholder": "Enter Last Name",
+            "lableTestId": "pm-input-lable"
+          },
+          "code": "<Input\n  label=\"Last Name\"\n  type=\"text\"\n  labelClassName=\"\"\n  placeholder=\"Enter Last Name\"\n  lableTestId=\"pm-input-lable\"\n/>"
+        },
+        {
+          "name": "InputWithoutLabel",
+          "props": {
+            "type": "text"
+          },
+          "code": "<Input\n  type=\"text\"\n/>"
+        },
+        {
+          "name": "InputWithError",
+          "props": {
+            "label": "Last Name",
+            "type": "text",
+            "labelClassName": "",
+            "placeholder": "Enter Last Name",
+            "lableTestId": "pm-input-lable",
+            "hasError": true
+          },
+          "code": "<Input\n  label=\"Last Name\"\n  type=\"text\"\n  labelClassName=\"\"\n  placeholder=\"Enter Last Name\"\n  lableTestId=\"pm-input-lable\"\n  hasError\n/>"
+        },
+        {
+          "name": "InputTypePassword",
+          "props": {
+            "label": "First Name",
+            "type": "password",
+            "placeholder": "Enter Password",
+            "lableTestId": "pm-input-lable"
+          },
+          "code": "<Input\n  label=\"First Name\"\n  type=\"password\"\n  placeholder=\"Enter Password\"\n  lableTestId=\"pm-input-lable\"\n/>"
+        },
+        {
+          "name": "InputWithDivAsLabel",
+          "props": {
+            "useDivLabel": true,
+            "label": "Card Digits",
+            "type": "text",
+            "placeholder": "Enter credit card digits",
+            "lableTestId": "pm-input-lable"
+          },
+          "code": "<Input\n  useDivLabel\n  label=\"Card Digits\"\n  type=\"text\"\n  placeholder=\"Enter credit card digits\"\n  lableTestId=\"pm-input-lable\"\n/>"
+        }
+      ],
+      "relatedComponents": ["NotificationsAlerts"]
+    },
+    "InputTags": {
+      "name": "InputTags",
+      "exportName": "InputTags",
+      "importStatement": "import { InputTags } from 'package'",
+      "category": "Global Components/InputTags",
+      "description": "",
+      "usageGuidelines": [],
+      "avoidGuidelines": [],
+      "lastUpdated": "",
+      "owner": "",
+      "props": {
+        "name": {
+          "type": "string",
+          "required": false
+        },
+        "label": {
+          "type": "string",
+          "required": false
+        },
+        "id": {
+          "type": "string",
+          "required": false
+        },
+        "theme": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["light", "dark"],
+          "default": "light"
+        },
+        "onChange": {
+          "type": "func",
+          "required": false
+        },
+        "onBlur": {
+          "type": "func",
+          "required": false
+        },
+        "value": {
+          "type": "string",
+          "required": false
+        },
+        "type": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["unknown"]
+        },
+        "errorMessage": {
+          "type": "string",
+          "required": false
+        },
+        "disabled": {
+          "type": "bool",
+          "required": false
+        },
+        "valid": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        },
+        "invalid": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        },
+        "maxLength": {
+          "type": "string",
+          "required": false
+        },
+        "textAlignment": {
+          "type": "string",
+          "required": false,
+          "default": "mvne-text-left"
+        },
+        "className": {
+          "type": "string",
+          "required": false,
+          "default": "mvne-w-full"
+        },
+        "placeholder": {
+          "type": "string",
+          "required": false
+        },
+        "lableTestId": {
+          "type": "string",
+          "required": false
+        },
+        "onInputChange": {
+          "type": "func",
+          "required": false
+        },
+        "onAddTagWithLoader": {
+          "type": "func",
+          "required": false
+        },
+        "onNewTag": {
+          "type": "func",
+          "required": false
+        },
+        "tags": {
+          "type": "string",
+          "required": false
+        },
+        "onDeleteTag": {
+          "type": "func",
+          "required": false
+        },
+        "maxTags": {
+          "type": "number",
+          "required": false
+        },
+        "isTagLoading": {
+          "type": "bool",
+          "required": false
+        },
+        "buttonLabel": {
+          "type": "string",
+          "required": false,
+          "default": "Add"
+        },
+        "loaderMessage": {
+          "type": "string",
+          "required": false
+        },
+        "buttonAlignment": {
+          "type": "string",
+          "required": false
+        },
+        "maxlimitMessage": {
+          "type": "string",
+          "required": false
+        },
+        "inputValidation": {
+          "type": "func",
+          "required": false
+        }
+      },
+      "examples": [
+        {
+          "name": "Default",
+          "props": {
+            "label": "Promotional Code",
+            "type": "tags",
+            "placeholder": "have a Promo Code?",
+            "lableTestId": "your-promot-input",
+            "className": "mvne-text-input mvne-placeholder-gray-400",
+            "maxLength": "15",
+            "textAlignment": "mvne-w-full",
+            "tags": [
+              {
+                "id": 0,
+                "text": "label 1"
+              },
+              {
+                "id": 1,
+                "text": "label 2"
+              }
+            ],
+            "buttonAlignment": "mvne-w-3/12",
+            "buttonLabel": "Add",
+            "theme": "light"
+          },
+          "code": "<InputTags\n  label=\"Promotional Code\"\n  type=\"tags\"\n  placeholder=\"have a Promo Code?\"\n  lableTestId=\"your-promot-input\"\n  className=\"mvne-text-input mvne-placeholder-gray-400\"\n  maxLength=\"15\"\n  textAlignment=\"mvne-w-full\"\n  tags={[{\"id\":0,\"text\":\"label 1\"},{\"id\":1,\"text\":\"label 2\"}]}\n  buttonAlignment=\"mvne-w-3/12\"\n  buttonLabel=\"Add\"\n  theme=\"light\"\n/>"
+        },
+        {
+          "name": "invalidPromo",
+          "props": {
+            "label": "Promo Code",
+            "placeholder": "have a Promo Code?",
+            "type": "tags",
+            "lableTestId": "invalidPromo",
+            "onInputChange": "() => {}",
+            "onAddTagWithLoader": "() => {}",
+            "hasError": true,
+            "maxlength": 10,
+            "buttonAlignment": "mvne-w-3/12",
+            "buttonLabel": "Add",
+            "theme": "light"
+          },
+          "code": "<InputTags\n  label=\"Promo Code\"\n  placeholder=\"have a Promo Code?\"\n  type=\"tags\"\n  lableTestId=\"invalidPromo\"\n  onInputChange=\"() => {}\"\n  onAddTagWithLoader=\"() => {}\"\n  hasError\n  maxlength={10}\n  buttonAlignment=\"mvne-w-3/12\"\n  buttonLabel=\"Add\"\n  theme=\"light\"\n/>"
+        },
+        {
+          "name": "maxNumberPromos",
+          "props": {
+            "label": "Promo Code",
+            "placeholder": "have a Promo Code?",
+            "type": "tags",
+            "lableTestId": "invalidPromo",
+            "onInputChange": "() => {}",
+            "onAddTagWithLoader": "() => {}",
+            "tags": [
+              {
+                "id": 0,
+                "text": "label 1"
+              },
+              {
+                "id": 1,
+                "text": "label 2"
+              },
+              {
+                "id": 3,
+                "text": "label 3"
+              },
+              null,
+              {
+                "id": 4,
+                "text": "label 4"
+              },
+              null,
+              {
+                "id": 5,
+                "text": "label 5"
+              }
+            ],
+            "disabled": true,
+            "maxTags": 5,
+            "maxlimitMessage": "You have added max number of promotional code that can be applied here",
+            "hasError": false,
+            "maxlength": 10,
+            "buttonAlignment": "mvne-w-3/12",
+            "buttonLabel": "Add",
+            "theme": "light"
+          },
+          "code": "<InputTags\n  label=\"Promo Code\"\n  placeholder=\"have a Promo Code?\"\n  type=\"tags\"\n  lableTestId=\"invalidPromo\"\n  onInputChange=\"() => {}\"\n  onAddTagWithLoader=\"() => {}\"\n  tags={[{\"id\":0,\"text\":\"label 1\"},{\"id\":1,\"text\":\"label 2\"},{\"id\":3,\"text\":\"label 3\"},null,{\"id\":4,\"text\":\"label 4\"},null,{\"id\":5,\"text\":\"label 5\"}]}\n  disabled\n  maxTags={5}\n  maxlimitMessage=\"You have added max number of promotional code that can be applied here\"\n  hasError={false}\n  maxlength={10}\n  buttonAlignment=\"mvne-w-3/12\"\n  buttonLabel=\"Add\"\n  theme=\"light\"\n/>"
+        }
+      ],
+      "relatedComponents": ["NotificationsAlerts"]
+    },
+    "Button": {
+      "name": "Button",
+      "exportName": "Button",
+      "importStatement": "import { Button } from 'package'",
+      "category": "Global Components/Buttons/Button",
+      "description": "Buttons allow users to perform an action. They have multiple styles for various needs, and are ideal for calling attention to where a user needs to do something in order to move forward in a flow.",
+      "usageGuidelines": [
+        "Use buttons to move through a transaction or to a new page. Keep the text short and precise. It should fit on a single line (our recommendation is 2-50 characters for French and English). Make sure the button text describes an action (ex. Go to Overview Page or Pay XX Now)."
+      ],
+      "avoidGuidelines": [
+        "Using them inside paragraphs, text or any small spaces. If needed, use links instead (link here)."
+      ],
+      "lastUpdated": "April 10, 2024",
+      "owner": "Digital Team",
+      "props": {
+        "theme": {
+          "type": "oneOf",
+          "required": true,
+          "values": ["light", "medium", "dark"],
+          "default": "light",
+          "description": "Theme (light/dark) acts as a bg colour reference for child components to render against."
+        },
+        "ariaLabel": {
+          "type": "string",
+          "required": false,
+          "default": "button-pmui",
+          "description": "A value for the aria label to be used by screen readers"
+        },
+        "isPagination": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        },
+        "className": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the list of classes to append to the root element"
+        },
+        "testId": {
+          "type": "string",
+          "required": false,
+          "description": "it is used by devs in every component to run test suites"
+        },
+        "id": {
+          "type": "string",
+          "required": false,
+          "description": "it is used by devs in every component to run test suites"
+        },
+        "type": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["submit", "button", "reset"],
+          "default": "button",
+          "description": "Basic element attribute"
+        },
+        "disabled": {
+          "type": "bool",
+          "required": false,
+          "default": false,
+          "description": "Sets the button with disabled state"
+        },
+        "onClick": {
+          "type": "func",
+          "required": false,
+          "default": "() => {}",
+          "description": "A function to be called when the button is clicked"
+        },
+        "variant": {
+          "type": "oneOf",
+          "required": true,
+          "values": ["primary", "secondary", "tertiary"],
+          "default": "primary",
+          "description": "Sets state of the button (Primary/Secondary/Tertiary)"
+        },
+        "icon": {
+          "type": "bool",
+          "required": false,
+          "default": false,
+          "description": "Sets if the button has an icon. true = with icon"
+        },
+        "iconPos": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["left", "right"],
+          "default": "right",
+          "description": "Position of the icon within the button (left/right)"
+        },
+        "iconSrc": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the icon image within the button"
+        },
+        "loading": {
+          "type": "bool",
+          "required": false,
+          "default": false,
+          "description": "Sets loading state of the button"
+        },
+        "loadingText": {
+          "type": "string",
+          "required": false,
+          "default": "Loading...",
+          "description": "Sets text for button loading"
+        },
+        "width": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["full", "half", "autopadding", "custom"],
+          "description": "Sets the width of the button (full,half, autoPadding ,custom)"
+        },
+        "widthCustom": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the default with of a button"
+        },
+        "widthMin": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the min width of a button in pixels"
+        },
+        "widthMax": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the max width of a button in pixels"
+        },
+        "href": {
+          "type": "string",
+          "required": false,
+          "description": "The href of the button"
+        },
+        "openInNewWindow": {
+          "type": "bool",
+          "required": false,
+          "description": "When true, causes the link (if href is provided) to open in a new window/tab"
+        },
+        "borderRadiusValue": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "examples": [
+        {
+          "name": "Primary",
+          "props": {
+            "type": "button",
+            "ariaLabel": "Primary Button",
+            "children": "Primary Button",
+            "testId": "btn-primary",
+            "className": "",
+            "theme": "light",
+            "variant": "primary",
+            "icon": false,
+            "iconPos": "left",
+            "iconSrc": "search",
+            "loading": false,
+            "loadingText": "Loading..."
+          },
+          "code": "<Button\n  type=\"button\"\n  ariaLabel=\"Primary Button\"\n  testId=\"btn-primary\"\n  className=\"\"\n  theme=\"light\"\n  variant=\"primary\"\n  icon={false}\n  iconPos=\"left\"\n  iconSrc=\"search\"\n  loading={false}\n  loadingText=\"Loading...\"\n>\n  Primary Button\n</Button>"
+        },
+        {
+          "name": "Secondary",
+          "props": {
+            "type": "button",
+            "ariaLabel": "Secondary Button",
+            "children": "Secondary Button",
+            "testId": "btn-secondary",
+            "className": "",
+            "theme": "light",
+            "variant": "secondary",
+            "icon": false,
+            "iconPos": "left",
+            "iconSrc": "search",
+            "loading": false,
+            "loadingText": "Loading..."
+          },
+          "code": "<Button\n  type=\"button\"\n  ariaLabel=\"Secondary Button\"\n  testId=\"btn-secondary\"\n  className=\"\"\n  theme=\"light\"\n  variant=\"secondary\"\n  icon={false}\n  iconPos=\"left\"\n  iconSrc=\"search\"\n  loading={false}\n  loadingText=\"Loading...\"\n>\n  Secondary Button\n</Button>"
+        },
+        {
+          "name": "Tertiary",
+          "props": {
+            "type": "button",
+            "ariaLabel": "Tertiary Button",
+            "children": "Tertiary Button",
+            "testId": "btn-tertiary",
+            "className": "",
+            "theme": "light",
+            "variant": "tertiary",
+            "icon": false,
+            "iconPos": "left",
+            "iconSrc": "search",
+            "loading": false,
+            "loadingText": "Loading..."
+          },
+          "code": "<Button\n  type=\"button\"\n  ariaLabel=\"Tertiary Button\"\n  testId=\"btn-tertiary\"\n  className=\"\"\n  theme=\"light\"\n  variant=\"tertiary\"\n  icon={false}\n  iconPos=\"left\"\n  iconSrc=\"search\"\n  loading={false}\n  loadingText=\"Loading...\"\n>\n  Tertiary Button\n</Button>"
+        },
+        {
+          "name": "Loader",
+          "props": {
+            "type": "button",
+            "icon": "true",
+            "iconPos": "left",
+            "iconSrc": "info",
+            "ariaLabel": "Loader Button",
+            "children": "Loading...",
+            "testId": "btn-loader",
+            "className": "",
+            "theme": "light",
+            "variant": "primary"
+          },
+          "code": "<Button\n  type=\"button\"\n  icon=\"true\"\n  iconPos=\"left\"\n  iconSrc=\"info\"\n  ariaLabel=\"Loader Button\"\n  testId=\"btn-loader\"\n  className=\"\"\n  theme=\"light\"\n  variant=\"primary\"\n>\n  Loading...\n</Button>"
+        },
+        {
+          "name": "Disabled",
+          "props": {
+            "type": "button",
+            "children": "Disabled Button",
+            "disabled": true,
+            "testId": "btn-disabled",
+            "width": "custom",
+            "theme": "light",
+            "variant": "primary"
+          },
+          "code": "<Button\n  type=\"button\"\n  disabled\n  testId=\"btn-disabled\"\n  width=\"custom\"\n  theme=\"light\"\n  variant=\"primary\"\n>\n  Disabled Button\n</Button>"
+        }
+      ],
+      "relatedComponents": ["Icon"]
+    },
+    "Heading": {
+      "name": "Heading",
+      "exportName": "Heading",
+      "importStatement": "import { Heading } from 'package'",
+      "category": "Global Components/Heading",
+      "description": "",
+      "usageGuidelines": [],
+      "avoidGuidelines": [],
+      "lastUpdated": "",
+      "owner": "",
+      "props": {
+        "id": {
+          "type": "string",
+          "required": false
+        },
+        "tag": {
+          "type": "oneOf",
+          "required": true,
+          "values": [
+            "display1",
+            "display2",
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "large",
+            "medium",
+            "small",
+            "micro"
+          ],
+          "default": "h1"
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "children": {
+          "type": "node",
+          "required": true
+        },
+        "testId": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "examples": [
+        {
+          "name": "display1",
+          "props": {
+            "tag": "display1",
+            "children": "Heading display1",
+            "testId": "display-one"
+          },
+          "code": "<Heading\n  tag=\"display1\"\n  testId=\"display-one\"\n>\n  Heading display1\n</Heading>"
+        },
+        {
+          "name": "display2",
+          "props": {
+            "tag": "display2",
+            "children": "Heading display2",
+            "testId": "display-two"
+          },
+          "code": "<Heading\n  tag=\"display2\"\n  testId=\"display-two\"\n>\n  Heading display2\n</Heading>"
+        },
+        {
+          "name": "h1",
+          "props": {
+            "tag": "h1",
+            "children": "Heading h1",
+            "testId": "heading-one"
+          },
+          "code": "<Heading\n  tag=\"h1\"\n  testId=\"heading-one\"\n>\n  Heading h1\n</Heading>"
+        },
+        {
+          "name": "h2",
+          "props": {
+            "tag": "h2",
+            "children": "Heading h2",
+            "testId": "heading-two"
+          },
+          "code": "<Heading\n  tag=\"h2\"\n  testId=\"heading-two\"\n>\n  Heading h2\n</Heading>"
+        },
+        {
+          "name": "h3",
+          "props": {
+            "tag": "h3",
+            "children": "Heading h3",
+            "testId": "heading-three"
+          },
+          "code": "<Heading\n  tag=\"h3\"\n  testId=\"heading-three\"\n>\n  Heading h3\n</Heading>"
+        },
+        {
+          "name": "h4",
+          "props": {
+            "tag": "h4",
+            "children": "Heading h4",
+            "testId": "heading-four"
+          },
+          "code": "<Heading\n  tag=\"h4\"\n  testId=\"heading-four\"\n>\n  Heading h4\n</Heading>"
+        },
+        {
+          "name": "h5",
+          "props": {
+            "tag": "h5",
+            "children": "Heading h5",
+            "testId": "heading-four"
+          },
+          "code": "<Heading\n  tag=\"h5\"\n  testId=\"heading-four\"\n>\n  Heading h5\n</Heading>"
+        },
+        {
+          "name": "h6",
+          "props": {
+            "tag": "h6",
+            "children": "Heading h6",
+            "testId": "heading-four"
+          },
+          "code": "<Heading\n  tag=\"h6\"\n  testId=\"heading-four\"\n>\n  Heading h6\n</Heading>"
+        },
+        {
+          "name": "large",
+          "props": {
+            "tag": "large",
+            "children": "Heading large",
+            "testId": "large"
+          },
+          "code": "<Heading\n  tag=\"large\"\n  testId=\"large\"\n>\n  Heading large\n</Heading>"
+        },
+        {
+          "name": "medium",
+          "props": {
+            "tag": "medium",
+            "children": "Heading medium",
+            "testId": "medium"
+          },
+          "code": "<Heading\n  tag=\"medium\"\n  testId=\"medium\"\n>\n  Heading medium\n</Heading>"
+        },
+        {
+          "name": "small",
+          "props": {
+            "tag": "small",
+            "children": "Heading small",
+            "testId": "small"
+          },
+          "code": "<Heading\n  tag=\"small\"\n  testId=\"small\"\n>\n  Heading small\n</Heading>"
+        },
+        {
+          "name": "micro",
+          "props": {
+            "tag": "micro",
+            "children": "Heading micro",
+            "testId": "micro"
+          },
+          "code": "<Heading\n  tag=\"micro\"\n  testId=\"micro\"\n>\n  Heading micro\n</Heading>"
+        }
+      ],
+      "relatedComponents": []
+    },
+    "Modal": {
+      "name": "Modal",
+      "exportName": "Modal",
+      "importStatement": "import { Modal } from 'package'",
+      "category": "Global Components/Modal",
+      "description": "The Modal Dialog Component is the default pop-up for all the portals. It is composed of a minimum of a header and the body text. It can also include.A close button and a maximum 2 CTA buttons, links and images can be included in the modal body.",
+      "usageGuidelines": [
+        "Use when a pop-up or confirmation dialog is required."
+      ],
+      "avoidGuidelines": [
+        "Do not use frequently. Try to accommodate messages or other information in the current view or page to avoid additional clicks."
+      ],
+      "lastUpdated": "January 22, 2024",
+      "owner": "Digital Team",
+      "props": {
+        "id": {
+          "type": "string",
+          "required": false,
+          "description": "Set ID for Modal component"
+        },
+        "testId": {
+          "type": "string",
+          "required": false
+        },
+        "children": {
+          "type": "node",
+          "required": true,
+          "description": "Set the content of the Modal using HTML"
+        },
+        "isOpen": {
+          "type": "bool",
+          "required": false,
+          "default": false,
+          "description": "sets if the item is active ( Only one active in one menu)"
+        },
+        "showCloseIcon": {
+          "type": "bool",
+          "required": false,
+          "default": true,
+          "description": "Sets if component has a close button."
+        },
+        "onClose": {
+          "type": "func",
+          "required": false,
+          "default": "() => {}",
+          "description": "Trigged function on closing Modal, mainly used for analytics."
+        },
+        "className": {
+          "type": "string",
+          "required": false,
+          "description": "Sets the list of classes to append to the root elemen."
+        },
+        "backdrop": {
+          "type": "bool",
+          "required": false,
+          "default": true,
+          "description": "Sets backdrop to the modal."
+        },
+        "onBodyClick": {
+          "type": "func",
+          "required": false
+        },
+        "popoUpTestId": {
+          "type": "string",
+          "required": false,
+          "description": "Used exclusively for unit testing Modal Content, required by devs and QA."
+        },
+        "theme": {
+          "type": "oneOf",
+          "required": false,
+          "values": ["light", "premium"],
+          "description": "Theme (light/premium) acts as a bg colour reference for child components to render against."
+        },
+        "closeImageIcon": {
+          "type": "string",
+          "required": false
+        },
+        "defaultClassNames": {
+          "type": "object",
+          "required": false,
+          "default": {}
+        },
+        "isPopupFocusEnable": {
+          "type": "bool",
+          "required": false,
+          "default": true
+        },
+        "useDefaultStyles": {
+          "type": "bool",
+          "required": false,
+          "default": false
+        }
+      },
+      "examples": [
+        {
+          "name": "Default",
+          "props": {
+            "isOpen": true,
+            "className": "mvne-p-12",
+            "theme": "light",
+            "isPopupFocusEnable": true
+          },
+          "code": "<Modal\n  isOpen\n  className=\"mvne-p-12\"\n  theme=\"light\"\n  isPopupFocusEnable\n/>"
+        },
+        {
+          "name": "Playground",
+          "props": {
+            "isOpen": false,
+            "backdrop": false,
+            "onClose": "() => {}",
+            "testId": "mvne-modal-sb",
+            "className": "mvne-p-12",
+            "popoUpTestId": "pm-modal-content",
+            "theme": "light",
+            "closeImageIcon": "",
+            "isPopupFocusEnable": true
+          },
+          "code": "<Modal\n  isOpen={false}\n  backdrop={false}\n  onClose=\"() => {}\"\n  testId=\"mvne-modal-sb\"\n  className=\"mvne-p-12\"\n  popoUpTestId=\"pm-modal-content\"\n  theme=\"light\"\n  closeImageIcon=\"\"\n  isPopupFocusEnable\n/>"
+        }
+      ],
+      "relatedComponents": []
+    }
+  }
+}
